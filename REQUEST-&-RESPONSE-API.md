@@ -71,7 +71,7 @@
 ## GET /api/main/budget
 해당 날짜의 요금 통계 출력
 
-### Parameter
+### Parameter (필수, NotNull)
 | 변수명 | 타입 | 설명 |
 |--|--|--|
 | checkInDate | String | 체크인 날짜 |
@@ -93,7 +93,7 @@
     ]
 ```
 
-## GET /api/main/reservations
+## GET /api/main/reservations (필수, NotNull)
 선택한 방의 가격 출력 
 
 ### Parameters
@@ -127,7 +127,7 @@
 ## POST /api/main/reservations
 선택한 방 예약
 
-### Parameters
+### Parameters (필수, NotNull)
 | 변수명 | 타입 | 설명 |
 |--|--|--|
 | roomId | Long | 방 Id |
