@@ -11,8 +11,8 @@
 | numberOfAdults | Integer | 어른의 수 |
 | numberOfKids | Integer | 어린이의 수 |
 | numberOfBabies | Integer | 유아의 수 |
-| lowestPrice | Double | 최저 요금 |
-| highestPrice | Double | 최고 요금 |
+| lowestPrice | Integer | 최저 요금 |
+| highestPrice | Integer | 최고 요금 |
 
 ### RESPONSE BODY
 ```json
