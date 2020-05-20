@@ -91,6 +91,7 @@
         199000,
         427000
     ]
+}
 ```
 
 ## GET /api/main/reservations (필수, NotNull)
