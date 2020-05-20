@@ -71,7 +71,13 @@
 ## GET /api/main/budget
 해당 날짜의 요금 통계 출력
 
-### RESPONSE BODY
+### Parameter
+| 변수명 | 타입 | 설명 |
+|--|--|--|
+| checkInDate | String | 체크인 날짜 |
+| checkOutDate | String | 체크아웃 날짜 |
+
+### Response Body
 ```json
 {
     "lowestPrice": 55.0,
@@ -87,9 +93,6 @@
     ]
 }
 ```
-
-### RESPONSE BODY
-없음
 
 ## GET /api/main/reservations
 선택한 방의 가격 출력 
