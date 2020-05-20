@@ -27,42 +27,42 @@
         "numberOfBabies": 0
     },
     "budget": {
-        "lowestPrice": 100.0,
-        "highestPrice": 500.0
+        "lowestPrice": 100000,
+        "highestPrice": 500000
     },
-    "numberOfHotels": 2,
-    "hotel": [
+    "numberOfRooms": 2,
+    "room": [
         {
-            "hotelId": 1,
-            "hotelName": "Downtown Harbourfront Private Room",
+            "roomId": 1,
+            "roomName": "Downtown Harbourfront Private Room",
             "country": "Canada",
-            "reviewScoresRating": 100,
+            "reviewScoresRating": 5.0,
             "price": {
-                "originPrice": 470.0,
-                "salesPrice": 423.0,
-                "totalPrice": 423.0
+                "originPrice": 470000,
+                "salesPrice": 423000,
+                "totalPrice": 423000
             },
             "medias": [
                 "https://a0.muscache.com/im/pictures/11780344/141c2c88_original.jpg?aki_policy=large"
             ],
             "badge": "슈퍼 호스트",
-            "reserved": true
+            "available": true
         },
         {
-            "hotelId": 2,
-            "hotelName": "Beautiful home in amazing area!",
+            "roomId": 2,
+            "roomName": "Beautiful home in amazing area!",
             "country": "Canada",
-            "reviewScoresRating": 97,
+            "reviewScoresRating": 4.85,
             "price": {
-                "originPrice": 100.0,
-                "salesPrice": 100.0,
-                "totalPrice": 100.0
+                "originPrice": 100000,
+                "salesPrice": 100000,
+                "totalPrice": 100000
             },
             "medias": [
                 "https://a0.muscache.com/im/pictures/11780344/141c2c88_original.jpg?aki_policy=large"
             ],
             "badge": "",
-            "reserved": true
+            "available": true
         }
     ]
 }
@@ -80,18 +80,17 @@
 ### Response Body
 ```json
 {
-    "lowestPrice": 55.0,
-    "highestPrice": 427.0,
-    "averagePrice": 153.33,
+    "lowestPrice": 55000,
+    "highestPrice": 427000,
+    "averagePrice": 153330,
     "prices": [
-        55.0,
-        67.0,
-        72.0,
-        100.0,
-        199.0,
-        427.0
+        55000,
+        67000,
+        72000,
+        100000,
+        199000,
+        427000
     ]
-}
 ```
 
 ## GET /api/main/reservations
@@ -112,16 +111,16 @@
 ```json
 {
     "bill": {
-        "salesPrice": 423.0,
-        "lengthOfStay": 1.0,
-        "priceWithoutFee": 423.0,
-        "cleaningFee": 85.0,
-        "securityDeposit": 250.0,
-        "priceWithFee": 758.0
+        "salesPrice": 423000,
+        "lengthOfStay": 1,
+        "priceWithoutFee": 423000,
+        "cleaningFee": 85000,
+        "securityDeposit": 250000,
+        "priceWithFee": 758000
     },
-    "reply": {
+    "review": {
         "numberOfReviews": 2,
-        "reviewScoresRating": 100
+        "reviewScoresRating": 5
     }
 }
 ```
