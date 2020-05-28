@@ -116,16 +116,16 @@ https://github.com/login/oauth/authorize?client_id={clientId}&scope=user%20publi
         427000
     ],
     "counts": [
-    	0,
-    	0,
-    	1,
-    	2,
-    	1,
-    	0,
-    	0,
-    	1,
-    	1
-    	]
+        0,
+        0,
+        1,
+        2,
+        1,
+        0,
+        0,
+        1,
+        1
+    ]
 }
 ```
 
