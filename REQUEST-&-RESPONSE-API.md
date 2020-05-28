@@ -1,6 +1,6 @@
 ## GitHub OAuth
 ```
-https://github.com/login/oauth/authorize?client_id={{clientId}}&scope=user%20public_repo
+https://github.com/login/oauth/authorize?client_id={clientId}&scope=user%20public_repo
 ```
 
 ## GET /api/main
