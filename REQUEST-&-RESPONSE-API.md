@@ -1,3 +1,8 @@
+## GitHub OAuth
+```
+https://github.com/login/oauth/authorize?client_id={{clientId}}&scope=user%20public_repo
+```
+
 ## GET /api/main
 메인 화면 출력
 
@@ -15,7 +20,7 @@
 | highestPrice | Integer | 최고 요금 |
 
 ### 파라미터가 없을 때 파라미터들의 기본값
-```
+```json
 {
     "reservationDate": {
         "checkInDate": "-999999999-01-01",
