@@ -14,6 +14,25 @@
 | lowestPrice | Integer | 최저 요금 |
 | highestPrice | Integer | 최고 요금 |
 
+### 파라미터가 없을 때 파라미터들의 기본값
+```
+{
+    "reservationDate": {
+        "checkInDate": "-999999999-01-01",
+        "checkOutDate": "+999999999-12-31"
+    },
+    "guest": {
+        "numberOfAdults": 0,
+        "numberOfKids": 0,
+        "numberOfBabies": 0
+    },
+    "budget": {
+        "lowestPrice": 0,
+        "highestPrice": 2147483647
+    }
+}
+```
+
 ### RESPONSE BODY
 ```json
 {
@@ -27,9 +46,9 @@
         "numberOfBabies": 0
     },
     "budget": {
-        "lowestPrice": 100000,
-        "highestPrice": 500000
-    },
+        "lowestPrice": 0,
+        "highestPrice": 2147483647
+    }
     "numberOfRooms": 2,
     "room": [
         {
@@ -90,7 +109,18 @@
         100000,
         199000,
         427000
-    ]
+    ],
+    "counts": [
+    	0,
+    	0,
+    	1,
+    	2,
+    	1,
+    	0,
+    	0,
+    	1,
+    	1
+    	]
 }
 ```
 
