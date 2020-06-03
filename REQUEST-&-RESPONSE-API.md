@@ -1,5 +1,5 @@
 # 서버 주소
-[http://15.165.69.44/](http://15.165.69.44/)
+[http://3.34.110.161/](http://3.34.110.161/)
 
 ## GET /api/github/oauth
 GitHub OAuth
